@@ -33,3 +33,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local downloads (not part of project) ###
+apache-maven-3.9.7/
+maven.zip
+task2.txt
+task3.txt
+task4.txt
+task5.txt
